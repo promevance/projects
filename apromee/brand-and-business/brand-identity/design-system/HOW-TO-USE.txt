@@ -1,0 +1,18 @@
+APROMÉE DESIGN SYSTEM, version 2
+
+Start here
+  apromee-brand-guidelines.pdf   the guideline, to read or send
+  apromee-logo-overview.png      every logo version on one sheet
+  README.md                      the same guideline as plain text
+
+For designers
+  assets/Logos, App icons, Patterns, Icons, Illustrations   outlined SVG (and PNG where useful)
+  assets/Motion                  the logo animation (MP4)
+  fonts/                         Outfit and DM Sans (free, SIL Open Font License, see assets/Licences)
+  Colours: Sunshine #F7C948, Deep Green #3D664C, Tangerine #F27A45, Warm Cream #F6E8C9, Off-white #FFF9ED
+
+For developers
+  tokens.json   colours (light and dark themes), type scale, spacing, radius, shadows
+  tokens.css    the same as CSS variables, with the fonts and text-style classes
+  components/   React components (Logo, Button, Tag, MenuCard): load tokens.css, components/bundle.css,
+                React 18 (components/lib), then components/bundle.js, which sets window.Apromee

@@ -1,0 +1,15 @@
+<!-- @dsCard group="Menu" height=360 subtitle="With a tag, and without" -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>MenuCard — preview</title></head>
+<body>
+<div id="root" class="ap-row" style="align-items: flex-start"></div>
+<script>
+  var A = window.Apromee, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h(React.Fragment, null,
+      h(A.MenuCard, { name: 'Item name', description: 'One plain, appetising sentence about it.', price: '[PRICE]', tag: 'New' }),
+      h(A.MenuCard, { name: 'Another item', description: 'Made fresh, ready fast.', price: '[PRICE]' })));
+</script>
+</body>
+</html>

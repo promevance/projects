@@ -1,0 +1,3 @@
+# MySQL Workbench backups
+*.bak
+*.mwb.bak

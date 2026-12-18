@@ -1,0 +1,62 @@
+/* apromée design tokens, generated from tokens.json */
+@font-face { font-family: 'Outfit'; src: url('fonts/Outfit-Variable.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'DM Sans'; src: url('fonts/DMSans-Variable.woff2') format('woff2'); font-weight: 100 1000; font-display: swap; }
+
+:root, [data-theme="light"] {
+  --sunshine: #f7c948;
+  --deep-green: #3d664c;
+  --deep-green-ink: #263e35;
+  --tangerine: #f27a45;
+  --tangerine-deep: #b4472a;
+  --cream: #f6e8c9;
+  --off-white: #fff9ed;
+  --white: #ffffff;
+  --muted: #4a5d55;
+  --line: #e6dcc6;
+  --bg: var(--off-white);
+  --surface: var(--white);
+  --ink: var(--deep-green-ink);
+  --ink-muted: var(--muted);
+  --action: var(--deep-green);
+  --on-action: var(--off-white);
+  --brand: var(--sunshine);
+  --spark: var(--tangerine);
+}
+[data-theme="dark"] {
+  --bg: var(--deep-green);
+  --surface: var(--deep-green-ink);
+  --ink: var(--off-white);
+  --ink-muted: var(--cream);
+  --action: var(--sunshine);
+  --on-action: var(--deep-green-ink);
+  --brand: var(--sunshine);
+  --spark: var(--tangerine);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+  --shadow-card: 0 18px 30px -18px rgba(38, 62, 53, 0.45);
+  --shadow-pop: 0 10px 0 -2px rgba(38, 62, 53, 0.18);
+  --font-display: "Outfit", "Avenir Next", system-ui, sans-serif;
+  --font-text: "DM Sans", "Helvetica Neue", system-ui, sans-serif;
+}
+.display-xl { font-family: var(--font-display); font-size: 72px; line-height: 76px; font-weight: 700; letter-spacing: -0.03em; }
+.display-l { font-family: var(--font-display); font-size: 52px; line-height: 56px; font-weight: 700; letter-spacing: -0.025em; }
+.headline { font-family: var(--font-display); font-size: 36px; line-height: 42px; font-weight: 600; letter-spacing: -0.02em; }
+.title { font-family: var(--font-display); font-size: 24px; line-height: 30px; font-weight: 600; letter-spacing: -0.01em; }
+.promo { font-family: var(--font-display); font-size: 20px; line-height: 28px; font-weight: 500; }
+.body-l { font-family: var(--font-text); font-size: 18px; line-height: 28px; font-weight: 400; }
+.body { font-family: var(--font-text); font-size: 16px; line-height: 24px; font-weight: 400; }
+.price { font-family: var(--font-text); font-size: 20px; line-height: 24px; font-weight: 700; }
+.label { font-family: var(--font-text); font-size: 13px; line-height: 18px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.small-print { font-family: var(--font-text); font-size: 12px; line-height: 16px; font-weight: 400; }

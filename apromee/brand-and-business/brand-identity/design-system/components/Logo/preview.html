@@ -1,0 +1,21 @@
+<!-- @dsCard group="Brand" height=200 subtitle="Wordmark and symbol, primary, reversed and mono" -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Logo — preview</title>
+<style>
+  .grid { display: flex; gap: 16px; padding: 16px; flex-wrap: wrap; }
+  .tile { height: 150px; padding: 0 28px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; gap: 24px; }
+  .sun { background: var(--sunshine); } .grn { background: var(--deep-green); } .wht { background: var(--white); border: 1px solid var(--line); }
+</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var A = window.Apromee, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', { className: 'grid' },
+      h('div', { className: 'tile sun' }, h(A.Logo, { height: 56 }), h(A.Logo, { kind: 'symbol', height: 64, label: 'apromée symbol' })),
+      h('div', { className: 'tile grn' }, h(A.Logo, { variant: 'reversed', height: 56 })),
+      h('div', { className: 'tile wht' }, h(A.Logo, { variant: 'mono', color: '#111111', height: 44 }), h(A.Logo, { small: true, height: 24 }))));
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!-- @dsCard group="Actions" height=150 subtitle="primary, brand, ghost · md and lg" -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Button — preview</title></head>
+<body>
+<div id="root"></div>
+<script>
+  var A = window.Apromee, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h('div', null,
+      h('div', { className: 'ap-row' }, h(A.Button, null, 'Order now'), h(A.Button, { variant: 'brand' }, 'Bring out the happy'), h(A.Button, { variant: 'ghost' }, 'View menu'), h(A.Button, { disabled: true }, 'Sold out')),
+      h('div', { className: 'ap-row' }, h(A.Button, { size: 'lg' }, 'Order now'), h(A.Button, { size: 'lg', variant: 'brand' }, 'See today’s menu'))));
+</script>
+</body>
+</html>
