@@ -38,7 +38,7 @@ Together the documents are meant to be enough for someone with the funding to ta
 - **Mature restaurant (base case):** about 210 orders a day, a €13.50 average ticket including VAT, about €928,000 net sales a year, restaurant EBITDA of about 13.5%.
 - **Break-even and payback:** about 144 orders a day to cover fixed costs; a €400,000 investment repaid in around four and a half years from opening.
 - **Funding:** validate first (about €150,000 in 2027), then release capital in tranches against performance gates. A five-restaurant rollout by 2031 needs about €3.3 million including a 10% contingency and a cash reserve; a three-restaurant plan needs about €2.2 million.
-- **Group result:** in the base case the group stays loss-making after central overhead through 2031, which is why the plan recommends staged funding.
+- **Group result:** in the base case the restaurant group stays loss-making after central overhead through 2031, which is why the plan recommends staged funding.
 
 ## Read this as
 

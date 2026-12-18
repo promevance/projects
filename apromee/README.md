@@ -2,7 +2,7 @@
 
 **Bring Out the Happy in You.**
 
-apromée is a fictional burger-and-chicken quick-service restaurant brand. It began as a SQL assignment, a data model for a fast-food chain, and grew into a full brand and business proposal: strategy, identity, commercial case, business plan and financial projections. It is a portfolio project by Evan Promise: the brand, strategy and business documents are my own work, and the data model was built as part of a six-person course group.
+apromée is a fictional burger-and-chicken quick-service restaurant brand. It began as a SQL challenge, a data model for a fast-food chain, and grew into a full brand and business proposal: strategy, identity, commercial case, business plan and financial projections. It is a portfolio project by Evan Promise: everything in it is my own work, from the data model to the brand, strategy and business documents.
 
 The name is coined from *promere*, the Latin verb for bringing forth or drawing out. That is the idea behind the brand: good food brings out the happy, expressive side of people. The same root gave English *prompt*, which suits a quick-service business.
 

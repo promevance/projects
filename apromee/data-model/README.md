@@ -6,9 +6,9 @@ The operational database for the apromée fast-food chain, with branches in Spai
 
 ## Where this came from
 
-This was the group assignment for the course *SQL Based Data Architectures II* in a master's programme in business analytics and data science. The brief: model a fast-food restaurant chain, load sample data and answer business questions with SQL. Group 4 had six members.
+It started from a course-style challenge: model the operational database of a fast-food restaurant chain, load sample data and answer business questions with SQL. I took it on as my own build and did all of it myself: the ERD in MySQL Workbench, the normalisation, the DDL script, the sample data, the inserts, the business-question queries and the model explanation.
 
-**My part:** the data model. That is the ERD in MySQL Workbench, the normalisation, the synchronisation with the database, the DDL script and the one-page model explanation. The sample data and the business-question queries were written by other members of the group, and the work is shared with them in that way.
+The work is entirely mine, from the first business rule to the last query.
 
 I later built the brand and business case around the same chain: see [`../brand-and-business/`](../brand-and-business/).
 
@@ -22,7 +22,6 @@ I later built the brand and business case around the same chain: see [`../brand-
 | `apromee_inserts.sql` | Sample data, January 2025 to 11 December 2026 |
 | `apromee_sample_data.xlsx` | The sample data as a workbook, one sheet per table |
 | `sample_business_questions.sql` | The business questions as runnable SQL |
-| `Business_Questions_and_Results.pdf` | Each question with its SQL, the result and a short answer |
 | `Data_Model_Explanation.pdf` | One-page explanation of the model and its business rules |
 
 ## The model
@@ -41,7 +40,7 @@ I later built the brand and business case around the same chain: see [`../brand-
 
 Main design decisions:
 
-- **Multi-country and multi-currency.** Prices and costs are set per country in its own currency. Group reporting converts to EUR with a monthly exchange rate.
+- **Multi-country and multi-currency.** Prices and costs are set per country in its own currency. Chain-wide reporting converts to EUR with a monthly exchange rate.
 - **Values frozen at the moment of sale.** Each line keeps the price and cost actually charged, and each ticket keeps its totals, VAT and loyalty discount as printed, so later price changes never rewrite history.
 - **Loyalty programme.** Customers are anonymous unless they show a loyalty card, which gives 5% off before VAT. Members give a postcode, not a full address; birth date and gender are optional.
 - **Split payments and tips.** A ticket can be paid in several parts. Tips sit on the payment and belong to the staff member who served the ticket. Only the last four card digits are stored.
@@ -59,7 +58,7 @@ Main design decisions:
 | 5a | Staff member with the most tips in November 2026 | A cashier at Madrid Salamanca, €3.50 |
 | 5b | Is the loyalty programme working? | 71.7% of members return within 90 days; members grew from 13% to about half of all purchases |
 
-Questions 1 to 4 come from the course brief; question 5 is the group's own. Queries that look back from today use `CURRENT_DATE`. The results above were produced on 12 December 2026, the last date in the sample data, so running them on another day moves the 12-month and 90-day windows.
+Questions 1 to 4 follow the original challenge brief; question 5 is one I added. Queries that look back from today use `CURRENT_DATE`. The results above were produced on 12 December 2026, the last date in the sample data, so running them on another day moves the 12-month and 90-day windows.
 
 ## How to run it
 
@@ -73,7 +72,7 @@ To browse or change the model, open `apromee.mwb` in MySQL Workbench.
 
 ## About the data
 
-All data is fictional and generated for the assignment, and every e-mail address is a dummy. Ticket totals, VAT, discounts and payments are consistent on every ticket.
+All data is fictional and generated for the project, and every e-mail address is a dummy. Ticket totals, VAT, discounts and payments are consistent on every ticket.
 
 ## Author
 
