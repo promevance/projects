@@ -5,6 +5,7 @@ Full projects, one folder each. Everything a project needs sits together in its 
 | Project | What it is |
 |---|---|
 | [`apromee/`](apromee/) | A fast-food restaurant concept, from SQL data model to brand strategy, business plan and financial projections |
+| [`realis-emo/`](realis-emo/) | A Madrid property intelligence brand and the machine-learning market analysis it was built to carry |
 
 ## Where the rest of my work lives
 
